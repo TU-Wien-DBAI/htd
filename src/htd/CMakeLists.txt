@@ -77,5 +77,5 @@ if(UNIX)
     )
 endif(UNIX)
 
-install(TARGETS htd DESTINATION lib)
+install(TARGETS htd DESTINATION ${CMAKE_INSTALL_LIBDIR})
 install(DIRECTORY "${PROJECT_SOURCE_DIR}/include/htd" DESTINATION include)

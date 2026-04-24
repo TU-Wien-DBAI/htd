@@ -51,5 +51,5 @@ if(UNIX)
     )
 endif(UNIX)
 
-install(TARGETS htd_cli DESTINATION lib)
+install(TARGETS htd_cli DESTINATION ${CMAKE_INSTALL_LIBDIR})
 install(DIRECTORY "${PROJECT_SOURCE_DIR}/include/htd_cli" DESTINATION include)

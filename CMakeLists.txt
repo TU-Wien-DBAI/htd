@@ -16,6 +16,7 @@ include(CPack)
 include(CTest)
 include(CheckIncludeFileCXX)
 include(WriteCompilerDetectionHeader)
+include(GNUInstallDirs)
 
 find_package(Git)
 if(GIT_FOUND)

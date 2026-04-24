@@ -55,5 +55,5 @@ if(MSVC)
     target_link_libraries(htd_io htd)
 endif(MSVC)
 
-install(TARGETS htd_io DESTINATION lib)
+install(TARGETS htd_io DESTINATION ${CMAKE_INSTALL_LIBDIR})
 install(DIRECTORY "${PROJECT_SOURCE_DIR}/include/htd_io" DESTINATION include)
